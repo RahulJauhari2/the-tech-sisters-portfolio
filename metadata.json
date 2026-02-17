@@ -1,0 +1,9 @@
+
+{
+  "name": "The Tech Sisters Portfolio",
+  "description": "A professional portfolio for two high-achieving BCA sisters, highlighting their expertise in DSA, Web Dev, Linux, and Agentic AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
